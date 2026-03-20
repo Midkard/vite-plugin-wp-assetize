@@ -1,0 +1,21 @@
+# packages
+node_modules/
+vendor/
+.pnpm-store/
+
+# building
+.build/
+.release/
+dist/
+lib/
+package-lock.json
+pnpm-lock.yaml
+
+# private
+.vscode/
+
+# dev
+.phpunit.result.cache
+.env
+__pycache__
+log/
