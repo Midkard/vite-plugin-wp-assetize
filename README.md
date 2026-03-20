@@ -167,7 +167,7 @@ wp_register_script(
 
 ## Requirements
 
-- Node.js 18+
+- Node.js 22+
 - Vite 5+
 
 ## License
